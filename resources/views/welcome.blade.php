@@ -92,7 +92,7 @@
                             <div class="txt">
                                 <h3>{{ $post->title }}</h3>
                                 <p class="muted">{{ $post->content }}</p>
-                                <span class="tag">Qualité • Sécurité • Traçabilité</span>
+                                <span class="tag">Qualité • Sécurité</span>
                             </div>
                             <img src="{{ asset('images/' . $post->image) }}" alt="Thé vert et plantes" />
                         </div>
